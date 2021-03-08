@@ -37,5 +37,8 @@ Please check the [Godot Engine community page](https://godotengine.org/community
 
 # Plugin features
 
-*coming soon* we'll be discussing further features implemented in this plugin such as configuration, finger tracking and more.
+- [[Enabling plugin features|EnablePlugin]]
+- [[Runtime selection|RuntimeSelection]]
+
+*more coming soon* we'll be discussing further features implemented in this plugin such as configuration, finger tracking and more.
 
