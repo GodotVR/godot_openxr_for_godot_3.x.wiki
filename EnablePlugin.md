@@ -4,6 +4,6 @@ Due to the design of Godots XR system the plugin will always autoload the OpenXR
 
 For this go into `Project->Project Settings` and select the `Plugins` tab:
 
-[[images/enable_plugin/png]]
+[[images/enable_plugin.png]]
 
 Make sure the `Enable` tickbox is ticked.
