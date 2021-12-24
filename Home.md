@@ -3,8 +3,9 @@ Welcome to the Godot OpenXR wiki!
 # Introduction
 This repository holds the source code and latest releases for the Godot OpenXR plugin.
 
-This plugin currently targets Godot 3.2.4 and up but does not currently work with the Godot 4 which is currently in development.
-Also note that this plugin depends on recent enhancements and fixes performed in 3.2.4 which is still in release candidate status at the time of writing this introduction. You should use the latest release candidate to make sure the plugin works. Release candidates are not on the download page but listed in the announcement blog posts that you can find [here](https://godotengine.org/news).
+This plugin currently targets Godot 3.4.0 and up but does not currently work with the Godot 4 which is currently in development.
+
+> Note that this plugin is under constant development and often relies on improvements in the current `3.x` branch for some of its latest features. We are taking care however that all the base functionality will work with the current stable Godot 3 release.
 
 Please follow the instructions in the readme of this repo for building the plugin from source.
 If you just want to download the latest release [check here](https://github.com/GodotVR/godot_openxr/releases).
