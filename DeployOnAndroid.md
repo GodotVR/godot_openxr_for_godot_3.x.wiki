@@ -18,7 +18,7 @@ Open the export settings again by opening the `Project` menu and selecting `Expo
 
 First make sure only the `Arm 64` architecture is selected:
 
-[[images/android_architetures.png]]
+[[images/android_architectures.png]]
 
 Then scroll down to the `XR Features section`. In here the important setting is the `XR Mode` which should be set to `OpenXR`. 
 Note that the other options shown here should be set according to your applications needs.
