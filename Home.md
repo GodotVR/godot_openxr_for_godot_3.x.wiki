@@ -18,7 +18,9 @@ Back in Godot create a new 3D scene and press ![the link button](images/link_but
 
 [[images/editable_children.png]]
 
-This is the bare minimum you need however for good measure we suggest adding a directional light and maybe a few mesh instance nodes so you have something to see. If you add those to the hand nodes you can visualise where your controllers are tracking. 
+> Note in 1.1.0 and earlier it is important to add a script on the root node and call `$FPSController.initialise()`, this is no longer required in v1.1.1 and later.
+
+This is the bare minimum you need however for good measure we suggest adding a directional light and maybe a few mesh instance nodes so you have something to see. If you add those to the hand nodes you can visualise where your controllers are tracking.
 
 Your scene should now look something like this:
 
