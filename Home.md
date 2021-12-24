@@ -42,6 +42,7 @@ Please check the [Godot Engine community page](https://godotengine.org/community
 
 - [[Enabling plugin features|EnablePlugin]]
 - [[Runtime selection|RuntimeSelection]]
+- [[Passthrough|Passthrough]]
 
 *more coming soon* we'll be discussing further features implemented in this plugin such as configuration, finger tracking and more.
 
