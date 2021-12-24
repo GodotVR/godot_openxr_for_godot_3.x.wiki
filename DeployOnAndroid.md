@@ -6,7 +6,7 @@ As with any other Android device, please follow [the instructions in the officia
 
 # Enable developer mode on the Quest
 
-You can only deploy games to the Meta Quest if developer mode is turned on. You can do this from the Oculus support application installed on your phone. Please [Follow the instructions on the Oculus developer site](https://developer.oculus.com/documentation/native/android/mobile-device-setup/).
+You can only deploy games to the Meta Quest if developer mode is turned on. You can do this from the Oculus support application installed on your phone. Please [follow the instructions on the Oculus developer site](https://developer.oculus.com/documentation/native/android/mobile-device-setup/#enable-developer-mode).
 
 You should also install the ADB drivers mentioned on this page.
 
