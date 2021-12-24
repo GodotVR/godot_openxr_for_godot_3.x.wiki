@@ -6,6 +6,7 @@ Passthrough allow for the camera input on the headset to be used within the head
 > Note that Passthrough was added in v1.1.1 of this plugin and requires the latest 3.4 release
 
 If you are using the `first person controller` scene you can simply enable passthrough by checking the `Start Passthrough` option on the controller node:
+
 [[images/start_passthrough.png]]
 
 If you rather do this through code you will first need to create an instance of the `OpenXRConfig` object. You can do this the same way the `first person controller` does and assign the `OpenXRConfig.gdns` as the script to a node, or you can instance it in code as shown below:
